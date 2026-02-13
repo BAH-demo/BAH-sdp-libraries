@@ -1,0 +1,25 @@
+/*
+  Example Jenkinsfile demonstrating the full security scanning pipeline
+  using Grype, Trivy, and Security Gate SDP libraries.
+
+  This pipeline:
+  1. Builds the container image
+  2. Generates an SBOM using Syft
+  3. Runs Grype vulnerability scan (with SBOM and false positive filtering)
+  4. Runs Trivy container image scan
+  5. Runs Trivy filesystem dependency scan
+  6. Runs Trivy IaC misconfiguration scan
+  7. Evaluates all results through the Security Gate
+     - Generates a Body of Evidence report
+     - Produces a human-readable summary for change request review boards
+     - Diffs against previous baseline to highlight NEW vulnerabilities
+     - Enforces go/no-go thresholds
+*/
+
+build()
+generate_sbom()
+scan_container_image()
+container_image_scan()
+filesystem_scan()
+iac_scan()
+evaluate()
