@@ -62,7 +62,7 @@ dependencies {
   testCompile group: 'org.gitlab4j', name: 'gitlab4j-api', version: '4.15.6'
   testCompile group: 'org.jenkins-ci.plugins.workflow', name: 'workflow-step-api', version:'2.10'
   runtime group: 'org.jenkins-ci.plugins.workflow', name: 'workflow-step-api', version:'2.10'
-  testCompile group: 'org.jenkins-ci.plugins.workflow', name: 'workflow-cps', version:'2.36'
+  testCompile group: 'org.jenkins-ci.plugins.workflow', name: 'workflow-cps', version:'3924.v473cff05db_a_a_'
   testCompile group: 'org.jenkins-ci', name: 'symbol-annotation', version:'1.10'
   compile group: 'org.codehaus.groovy', name: 'groovy-all', version:'2.4.11'
   testCompile group: 'org.spockframework', name: 'spock-core', version:'1.1-groovy-2.4'
@@ -70,14 +70,14 @@ dependencies {
   testImplementation group: 'org.kohsuke', name: 'github-api', version: '1.135'
   // our plugin deps
   testImplementation group: 'org.jenkins-ci.plugins.workflow', name: 'workflow-step-api', version:'2.10'
-  testImplementation group: 'org.jenkins-ci.plugins.workflow', name: 'workflow-cps', version:'2.36'
+  testImplementation group: 'org.jenkins-ci.plugins.workflow', name: 'workflow-cps', version:'3924.v473cff05db_a_a_'
   testImplementation group: 'org.jenkins-ci.plugins.workflow', name: 'workflow-scm-step', version:'2.7'
   testImplementation group: 'org.jenkins-ci.plugins.workflow', name: 'workflow-durable-task-step', version:'2.21'
   testImplementation group: "org.jenkins-ci.plugins.workflow", name: "workflow-basic-steps", version: "2.9"
-  testImplementation group: 'org.jenkins-ci.plugins', name: 'slack', version:'2.3'
+  testImplementation group: 'org.jenkins-ci.plugins', name: 'slack', version:'731.v79071e0a_8547'
   testImplementation group: 'org.jenkins-ci.plugins', name: 'pipeline-stage-step', version:'2.3'
-  testImplementation group: 'org.jenkins-ci.plugins', name: 'ssh-agent', version:'1.16'
-  testImplementation group: "org.jenkins-ci.plugins", name: "pipeline-utility-steps", version: "2.1.0"
+  testImplementation group: 'org.jenkins-ci.plugins', name: 'ssh-agent', version:'346.vda_a_c4f2c8e50'
+  testImplementation group: "org.jenkins-ci.plugins", name: "pipeline-utility-steps", version: "2.18.0"
   testImplementation group: "org.jenkins-ci.plugins", name: "credentials-binding", version: "1.16"
   testImplementation group: "org.jenkins-ci.plugins", name: "docker-workflow", version: "1.17"
   testImplementation group: "org.jenkins-ci.plugins", name: "sonar", version: "2.11"
